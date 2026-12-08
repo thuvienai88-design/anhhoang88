@@ -1,0 +1,57 @@
+name: CallPrefixBlocker
+options:
+  bundleIdPrefix: com.vn
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.4"
+
+targets:
+  CallPrefixBlocker:
+    type: application
+    platform: iOS
+    sources:
+      - path: CallPrefixBlocker
+      - path: Shared
+    info:
+      path: CallPrefixBlocker/Info.plist
+    entitlements:
+      path: CallPrefixBlocker/CallPrefixBlocker.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vn.callprefixblocker
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    dependencies:
+      - target: CallBlockerExtension
+        embed: true
+
+  CallBlockerExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: CallBlockerExtension
+      - path: Shared
+    info:
+      path: CallBlockerExtension/Info.plist
+    entitlements:
+      path: CallBlockerExtension/CallBlockerExtension.entitlements
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vn.callprefixblocker.CallBlockerExtension
+        SWIFT_VERSION: "5.0"
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+
+  CallPrefixBlockerTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vn.callprefixblocker.Tests
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES

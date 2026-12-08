@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* CallPrefixBlockerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* CallPrefixBlockerApp.swift */; };
+		AA0000020000000000000001 /* RuleListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000001 /* RuleListViewModel.swift */; };
+		AA0000030000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000030000000000000001 /* ContentView.swift */; };
+		AA0000040000000000000001 /* AddRuleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000001 /* AddRuleView.swift */; };
+		AA0000050000000000000001 /* SetupGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000001 /* SetupGuideView.swift */; };
+		AA0000060000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000001 /* Assets.xcassets */; };
+		AA0000070000000000000001 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000001 /* AppConfig.swift */; };
+		AA0000080000000000000001 /* BlockRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000001 /* BlockRule.swift */; };
+		AA0000090000000000000001 /* BlockRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000001 /* BlockRuleStore.swift */; };
+		AA0000100000000000000001 /* CallDirectoryHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000100000000000000001 /* CallDirectoryHandler.swift */; };
+		AA0000110000000000000001 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000001 /* AppConfig.swift */; };
+		AA0000120000000000000001 /* BlockRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000001 /* BlockRule.swift */; };
+		AA0000130000000000000001 /* BlockRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000001 /* BlockRuleStore.swift */; };
+		AA0000140000000000000001 /* CallBlockerExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BB0000150000000000000001 /* CallBlockerExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA0000150000000000000001 /* BlockRuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000160000000000000001 /* BlockRuleTests.swift */; };
+		AA0000160000000000000001 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000001 /* AppConfig.swift */; };
+		AA0000170000000000000001 /* BlockRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000001 /* BlockRule.swift */; };
+		AA0000180000000000000001 /* BlockRuleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000001 /* BlockRuleStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC0000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EE0000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD0000020000000000000001;
+			remoteInfo = CallBlockerExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FF0000010000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AA0000140000000000000001 /* CallBlockerExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BB0000010000000000000001 /* CallPrefixBlockerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallPrefixBlockerApp.swift; sourceTree = "<group>"; };
+		BB0000020000000000000001 /* RuleListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleListViewModel.swift; sourceTree = "<group>"; };
+		BB0000030000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB0000040000000000000001 /* AddRuleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRuleView.swift; sourceTree = "<group>"; };
+		BB0000050000000000000001 /* SetupGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupGuideView.swift; sourceTree = "<group>"; };
+		BB0000060000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0000070000000000000001 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		BB0000080000000000000001 /* BlockRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockRule.swift; sourceTree = "<group>"; };
+		BB0000090000000000000001 /* BlockRuleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockRuleStore.swift; sourceTree = "<group>"; };
+		BB0000100000000000000001 /* CallDirectoryHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallDirectoryHandler.swift; sourceTree = "<group>"; };
+		BB0000110000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000120000000000000001 /* CallPrefixBlocker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CallPrefixBlocker.entitlements; sourceTree = "<group>"; };
+		BB0000130000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000140000000000000001 /* CallBlockerExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CallBlockerExtension.entitlements; sourceTree = "<group>"; };
+		BB0000150000000000000001 /* CallBlockerExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CallBlockerExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000160000000000000001 /* BlockRuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockRuleTests.swift; sourceTree = "<group>"; };
+		BB0000170000000000000001 /* CallPrefixBlocker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CallPrefixBlocker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000180000000000000001 /* CallPrefixBlockerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CallPrefixBlockerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		110000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		110000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		110000030000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		220000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				220000020000000000000001 /* CallPrefixBlocker */,
+				220000050000000000000001 /* CallBlockerExtension */,
+				220000060000000000000001 /* Shared */,
+				220000070000000000000001 /* Tests */,
+				220000080000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		220000020000000000000001 /* CallPrefixBlocker */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* CallPrefixBlockerApp.swift */,
+				220000030000000000000001 /* ViewModels */,
+				220000040000000000000001 /* Views */,
+				BB0000060000000000000001 /* Assets.xcassets */,
+				BB0000110000000000000001 /* Info.plist */,
+				BB0000120000000000000001 /* CallPrefixBlocker.entitlements */,
+			);
+			path = CallPrefixBlocker;
+			sourceTree = "<group>";
+		};
+		220000030000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000020000000000000001 /* RuleListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		220000040000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000030000000000000001 /* ContentView.swift */,
+				BB0000040000000000000001 /* AddRuleView.swift */,
+				BB0000050000000000000001 /* SetupGuideView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		220000050000000000000001 /* CallBlockerExtension */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000100000000000000001 /* CallDirectoryHandler.swift */,
+				BB0000130000000000000001 /* Info.plist */,
+				BB0000140000000000000001 /* CallBlockerExtension.entitlements */,
+			);
+			path = CallBlockerExtension;
+			sourceTree = "<group>";
+		};
+		220000060000000000000001 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000070000000000000001 /* AppConfig.swift */,
+				BB0000080000000000000001 /* BlockRule.swift */,
+				BB0000090000000000000001 /* BlockRuleStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		220000070000000000000001 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000160000000000000001 /* BlockRuleTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		220000080000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000170000000000000001 /* CallPrefixBlocker.app */,
+				BB0000150000000000000001 /* CallBlockerExtension.appex */,
+				BB0000180000000000000001 /* CallPrefixBlockerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD0000010000000000000001 /* CallPrefixBlocker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 550000020000000000000001 /* Build configuration list for PBXNativeTarget "CallPrefixBlocker" */;
+			buildPhases = (
+				330000010000000000000001 /* Sources */,
+				110000010000000000000001 /* Frameworks */,
+				440000010000000000000001 /* Resources */,
+				FF0000010000000000000001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				660000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = CallPrefixBlocker;
+			productName = CallPrefixBlocker;
+			productReference = BB0000170000000000000001 /* CallPrefixBlocker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DD0000020000000000000001 /* CallBlockerExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 550000030000000000000001 /* Build configuration list for PBXNativeTarget "CallBlockerExtension" */;
+			buildPhases = (
+				330000020000000000000001 /* Sources */,
+				110000020000000000000001 /* Frameworks */,
+				440000020000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CallBlockerExtension;
+			productName = CallBlockerExtension;
+			productReference = BB0000150000000000000001 /* CallBlockerExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DD0000030000000000000001 /* CallPrefixBlockerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 550000040000000000000001 /* Build configuration list for PBXNativeTarget "CallPrefixBlockerTests" */;
+			buildPhases = (
+				330000030000000000000001 /* Sources */,
+				110000030000000000000001 /* Frameworks */,
+				440000030000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CallPrefixBlockerTests;
+			productName = CallPrefixBlockerTests;
+			productReference = BB0000180000000000000001 /* CallPrefixBlockerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE0000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					DD0000010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					DD0000020000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					DD0000030000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 550000010000000000000001 /* Build configuration list for PBXProject "CallPrefixBlocker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = 220000010000000000000001;
+			productRefGroup = 220000080000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD0000010000000000000001 /* CallPrefixBlocker */,
+				DD0000020000000000000001 /* CallBlockerExtension */,
+				DD0000030000000000000001 /* CallPrefixBlockerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		440000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000060000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		440000020000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		440000030000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		330000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* CallPrefixBlockerApp.swift in Sources */,
+				AA0000020000000000000001 /* RuleListViewModel.swift in Sources */,
+				AA0000030000000000000001 /* ContentView.swift in Sources */,
+				AA0000040000000000000001 /* AddRuleView.swift in Sources */,
+				AA0000050000000000000001 /* SetupGuideView.swift in Sources */,
+				AA0000070000000000000001 /* AppConfig.swift in Sources */,
+				AA0000080000000000000001 /* BlockRule.swift in Sources */,
+				AA0000090000000000000001 /* BlockRuleStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		330000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000100000000000000001 /* CallDirectoryHandler.swift in Sources */,
+				AA0000110000000000000001 /* AppConfig.swift in Sources */,
+				AA0000120000000000000001 /* BlockRule.swift in Sources */,
+				AA0000130000000000000001 /* BlockRuleStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		330000030000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000150000000000000001 /* BlockRuleTests.swift in Sources */,
+				AA0000160000000000000001 /* AppConfig.swift in Sources */,
+				AA0000170000000000000001 /* BlockRule.swift in Sources */,
+				AA0000180000000000000001 /* BlockRuleStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		660000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DD0000020000000000000001 /* CallBlockerExtension */;
+			targetProxy = CC0000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		770000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		770000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		770000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CallPrefixBlocker/CallPrefixBlocker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CallPrefixBlocker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vn.callprefixblocker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		770000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CallPrefixBlocker/CallPrefixBlocker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CallPrefixBlocker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vn.callprefixblocker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		770000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = CallBlockerExtension/CallBlockerExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CallBlockerExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vn.callprefixblocker.CallBlockerExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		770000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = CallBlockerExtension/CallBlockerExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CallBlockerExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vn.callprefixblocker.CallBlockerExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		770000070000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vn.callprefixblocker.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		770000080000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vn.callprefixblocker.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		550000010000000000000001 /* Build configuration list for PBXProject "CallPrefixBlocker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				770000010000000000000001 /* Debug */,
+				770000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		550000020000000000000001 /* Build configuration list for PBXNativeTarget "CallPrefixBlocker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				770000030000000000000001 /* Debug */,
+				770000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		550000030000000000000001 /* Build configuration list for PBXNativeTarget "CallBlockerExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				770000050000000000000001 /* Debug */,
+				770000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		550000040000000000000001 /* Build configuration list for PBXNativeTarget "CallPrefixBlockerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				770000070000000000000001 /* Debug */,
+				770000080000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE0000010000000000000001 /* Project object */;
+}

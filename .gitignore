@@ -1,0 +1,11 @@
+# Xcode & macOS
+.DS_Store
+build/
+build_free/
+build_paid/
+out/
+DerivedData/
+*.xcarchive
+*.ipa
+*.xcuserstate
+xcuserdata/
